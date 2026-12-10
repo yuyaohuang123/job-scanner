@@ -235,6 +235,82 @@ def is_business_function(title):
 is_finance_function = is_business_function
 
 
+# --- Start-window eligibility -------------------------------------------
+#
+# The user is a UK second-year who cannot start before June 2027, so a role
+# beginning in January, a spring week, or anything from a past cycle is no
+# use however well it matches otherwise.
+#
+# Titles state the start only sometimes, so this is deliberately three-way:
+# "too_early" is returned only on positive evidence, and genuinely ambiguous
+# postings come back "check" and are kept rather than silently dropped.
+
+EARLIEST_START_YEAR = 2027
+EARLIEST_START_MONTH = 6  # June
+
+_MONTHS = {
+    "january": 1, "jan": 1, "february": 2, "feb": 2, "march": 3, "mar": 3,
+    "april": 4, "apr": 4, "may": 5, "june": 6, "jun": 6, "july": 7, "jul": 7,
+    "august": 8, "aug": 8, "september": 9, "sept": 9, "sep": 9,
+    "october": 10, "oct": 10, "november": 11, "nov": 11, "december": 12, "dec": 12,
+}
+_MONTH_RE = re.compile(
+    r"(?<![a-z])(" + "|".join(sorted(_MONTHS, key=len, reverse=True)) + r")(?![a-z])",
+    re.IGNORECASE)
+_YEAR_RE = re.compile(r"(?<!\d)(20[2-3]\d)(?!\d)")
+
+# First-year spring programmes: a week in March or April, and not open to a
+# penultimate-year student anyway.
+SPRING_PROGRAMME_RE = _words(
+    "spring week", "spring weeks", "spring insight", "spring programme",
+    "spring program", "insight week", "spring into", "first year",
+    "first-year", "winter insight",
+)
+
+# Phrases that pin a start before the summer.
+EARLY_START_RE = re.compile(
+    r"(january|february|march|april|may|winter)\s*(start|intake|20\d\d)"
+    r"|(start|starting|commencing|intake)\s*(in\s*)?(january|february|march|april|may|winter)"
+    r"|winter[/ ]spring",
+    re.IGNORECASE)
+
+
+def classify_start(title, close_date=None):
+    """Return 'eligible', 'too_early' or 'check' for the user's start window.
+
+    'check' means the title simply doesn't say -- most off-cycle postings --
+    so the listing is kept and flagged rather than discarded on a guess.
+    """
+    title = title or ""
+    years = sorted(int(y) for y in _YEAR_RE.findall(title))
+
+    # A past cycle, e.g. a leftover "2026 Summer Analyst".
+    if years and max(years) < EARLIEST_START_YEAR:
+        return "too_early"
+
+    if SPRING_PROGRAMME_RE.search(title):
+        return "too_early"
+
+    if EARLY_START_RE.search(title):
+        return "too_early"
+
+    months = [_MONTHS[m.lower()] for m in _MONTH_RE.findall(title)]
+    if months and years and max(years) == EARLIEST_START_YEAR:
+        # Every month named sits before June of the earliest acceptable year.
+        if all(m < EARLIEST_START_MONTH for m in months):
+            return "too_early"
+        if any(m >= EARLIEST_START_MONTH for m in months):
+            return "eligible"
+
+    if years and max(years) >= EARLIEST_START_YEAR:
+        summerish = _words("summer", "july", "august", "september", "autumn", "placement year")
+        if summerish.search(title):
+            return "eligible"
+        return "check"
+
+    return "check"
+
+
 # --- Region classification ----------------------------------------------
 
 # Ordered: the first region whose terms appear wins. Hong Kong is checked

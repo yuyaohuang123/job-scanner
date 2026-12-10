@@ -80,6 +80,15 @@ def scan_firm(firm, session, delay, known=None):
                 continue
             posting["function"] = "business"
 
+        # Start window: the user cannot begin before June 2027, so drop
+        # postings that positively say otherwise (January starts, spring
+        # weeks, leftovers from a past cycle). Ambiguous ones are kept and
+        # tagged "check".
+        start = filters.classify_start(posting["title"], posting.get("close_date"))
+        if start == "too_early":
+            continue
+        posting["start"] = start
+
         posting["firm"] = firm["name"]
         posting["tier"] = firm.get("tier", "Other")
         posting["platform"] = firm.get("platform", "")
