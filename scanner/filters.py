@@ -268,6 +268,14 @@ SPRING_PROGRAMME_RE = _words(
 )
 
 # Phrases that pin a start before the summer.
+# "January to June 2027", "Feb - Aug 2027": the first month is the start,
+# and it must be checked before the summer shortcut below, or a range that
+# merely ENDS in the summer reads as a summer programme.
+_MONTH_NAMES = "|".join(sorted(_MONTHS, key=len, reverse=True))
+MONTH_RANGE_RE = re.compile(
+    rf"(?<![a-z])({_MONTH_NAMES})\s*(?:to|till|until|through|[-–—])\s*({_MONTH_NAMES})(?![a-z])",
+    re.IGNORECASE)
+
 EARLY_START_RE = re.compile(
     r"(january|february|march|april|may|winter)\s*(start|intake|20\d\d)"
     r"|(start|starting|commencing|intake)\s*(in\s*)?(january|february|march|april|may|winter)"
@@ -294,18 +302,28 @@ def classify_start(title, close_date=None):
     if EARLY_START_RE.search(title):
         return "too_early"
 
+    span = MONTH_RANGE_RE.search(title)
+    if span:
+        start_month = _MONTHS[span.group(1).lower()]
+        return "too_early" if start_month < EARLIEST_START_MONTH else "eligible"
+
+    # A summer or autumn programme is fine even if another month appears,
+    # which is usually a deadline ("Summer 2027, apply by January").
+    summerish = _words("summer", "july", "august", "september", "october",
+                       "autumn", "fall", "placement year")
+    if years and max(years) >= EARLIEST_START_YEAR and summerish.search(title):
+        return "eligible"
+
     months = [_MONTHS[m.lower()] for m in _MONTH_RE.findall(title)]
     if months and years and max(years) == EARLIEST_START_YEAR:
-        # Every month named sits before June of the earliest acceptable year.
-        if all(m < EARLIEST_START_MONTH for m in months):
+        # The EARLIEST month named is the start. A range such as FWD's
+        # "(H1) January to June 2027" begins in January, however late it
+        # runs -- taking the latest month would wave that through.
+        if min(months) < EARLIEST_START_MONTH:
             return "too_early"
-        if any(m >= EARLIEST_START_MONTH for m in months):
-            return "eligible"
+        return "eligible"
 
     if years and max(years) >= EARLIEST_START_YEAR:
-        summerish = _words("summer", "july", "august", "september", "autumn", "placement year")
-        if summerish.search(title):
-            return "eligible"
         return "check"
 
     return "check"

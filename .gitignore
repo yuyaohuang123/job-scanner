@@ -43,3 +43,6 @@ data/dry_big.txt
 data/big_verified.json
 data/g500_*.json
 data/g500_*.log
+data/verify_g500.txt
+data/g500_verified.json
+data/eligible_roles.md

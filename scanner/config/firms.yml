@@ -1138,3 +1138,58 @@ firms:
     host: join.disneycareers.com
     search_path: global/en/search-results
     # jobs.disneycareers.com redirects here; this is the host the site calls.
+
+  # ------------- Round 4: global-500 sweep (2026-12-10)
+  # 248 names swept; 26 Workday tenants found, 23 new. Only those with
+  # business-function early-careers roles in our regions are enabled.
+  # Rejected: Tencent (its Workday tenant is the international board --
+  # Singapore/Tokyo/Palo Alto; mainland hiring is on a separate system),
+  # and US-only boards (Target, Clorox, Ecolab, Corteva, FMC, Mosaic, PPG,
+  # Carrier, Kone, Alcoa, New Balance, Chipotle, Papa Johns). Nando's,
+  # Pret and Arriva carry no early-careers roles at all right now.
+
+  - name: FWD Group
+    tier: Corporate - Insurance
+    platform: workday
+    enabled: true
+    business_only: true
+    host: fwd.wd3.myworkdayjobs.com
+    tenant: fwd
+    site: FwdCareerSite
+    # Seven Hong Kong business/co-op interns at time of adding.
+
+  - name: TJX
+    tier: Corporate - Retail
+    platform: workday
+    enabled: true
+    business_only: true
+    host: tjx.wd1.myworkdayjobs.com
+    tenant: tjx
+    site: Tjx_External
+    passes:
+      - workerSubType: ["50690cc8a2de1000cd31ee2619550000", "50690cc8a2de1000cd31f12fa3ad0001"]
+      - locations: ["4dba04fa085a1001f15adac3b7d70000", "fc0849cf510a102a03c451791be00000", "fc0849cf510a102a03c41911726e0000", "fc0849cf510a102a03c44a46c28c0000", "fc0849cf510a102a03c40845f4d10000"]
+    # Global Sourcing & Procurement Placement, Watford.
+
+  - name: AIA Group
+    tier: Corporate - Insurance
+    platform: workday
+    enabled: true
+    business_only: true
+    host: aia.wd3.myworkdayjobs.com
+    tenant: aia
+    site: External
+    passes:
+      - workerSubType: ["bd3d6b20175f01ed58af1567352c2c0d"]
+      - locationCountry: ["d903bb3fedad45039383f6de334ad4db", "6cb77610a8a543aea2d6bc10457e35d4", "d4afdeb461d446e4babd204bd102dba8"]
+    # Actuarial Intern, Shanghai.
+
+  - name: Pladis
+    tier: Corporate - FMCG
+    platform: workday
+    enabled: true
+    business_only: true
+    host: pladis.wd3.myworkdayjobs.com
+    tenant: pladis
+    site: Pladis_Careers
+    # McVitie's parent, UK-headquartered; UK cycle opens later.
