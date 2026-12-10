@@ -1129,3 +1129,12 @@ firms:
   - { name: Experian, tier: 'Corporate - Data', platform: smartrecruiters, enabled: true, business_only: true, board: experian }
   - { name: WPP, tier: 'Corporate - Media', platform: greenhouse, enabled: true, business_only: true, board: wpp }
   - { name: Deliveroo, tier: 'Corporate - Tech', platform: greenhouse, enabled: true, business_only: true, board: deliveroo }
+
+  - name: Walt Disney
+    tier: Corporate - Media
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: join.disneycareers.com
+    search_path: global/en/search-results
+    # jobs.disneycareers.com redirects here; this is the host the site calls.

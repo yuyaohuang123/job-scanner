@@ -1,0 +1,251 @@
+# Round 4: global top-500-scale employers not covered by earlier sweeps.
+# Focus on those with a UK or Greater China presence and commercial /
+# finance / analytics early-careers intakes.
+Walt Disney
+Disney
+Comcast
+NBCUniversal
+Paramount
+Lionsgate
+Electronic Arts
+Activision Blizzard
+Ubisoft
+Take-Two Interactive
+Roblox
+Epic Games
+King
+Riot Games
+Walmart
+Costco
+Target
+Home Depot
+Lowes
+Best Buy
+TJX
+Ross Stores
+Gap
+Levi Strauss
+Nike
+Adidas
+Puma
+New Balance
+Under Armour
+VF Corporation
+Ralph Lauren
+Tapestry
+Capri Holdings
+Hugo Boss
+Zalando
+ASOS
+Boohoo
+Shein
+Inditex
+H&M
+Uniqlo
+Fast Retailing
+McDonalds
+Yum Brands
+Restaurant Brands
+Chipotle
+Domino's
+Papa Johns
+Subway
+Nando's
+Pret a Manger
+Itsu
+Leon
+Wagamama
+PepsiCo
+Keurig Dr Pepper
+Monster Beverage
+Red Bull
+Suntory
+Asahi
+Kirin
+Molson Coors
+Constellation Brands
+Brown-Forman
+Bacardi
+William Grant
+Edrington
+Campari
+Treasury Wine Estates
+Procter and Gamble
+Clorox
+SC Johnson
+Unicharm
+Ocean Spray
+McCormick
+Hormel
+Tyson Foods
+Conagra
+Campbell Soup
+JM Smucker
+Hershey
+Mccain Foods
+Lactalis
+Arla Foods
+Muller
+Saputo
+Fonterra
+Glanbia
+Kerry Group
+Ornua
+Pilgrims
+2 Sisters Food Group
+Moy Park
+ABP Food Group
+Dairy Crest
+Weetabix
+Warburtons
+Pladis
+United Biscuits
+Fever-Tree
+Innocent Drinks
+Graze
+Huel
+Gousto
+HelloFresh
+Deliveroo
+Just Eat Takeaway
+Getir
+Gorillas
+Zapp
+Amazon Web Services
+Microsoft Azure
+Alphabet
+Snap
+Pinterest
+Reddit
+LinkedIn
+TikTok
+ByteDance
+Alibaba
+Tencent
+Baidu
+JD.com
+Meituan
+Pinduoduo
+NetEase
+Xiaomi
+Huawei
+ZTE
+Lenovo
+Haier
+Midea
+Gree
+BYD
+NIO
+Xpeng
+Li Auto
+Geely
+Great Wall Motor
+SAIC
+Dongfeng
+FAW
+CATL
+LONGi
+Trina Solar
+JinkoSolar
+Sinopec
+PetroChina
+CNOOC
+State Grid
+China Mobile
+China Telecom
+China Unicom
+Ping An
+China Life
+PICC
+AIA Group
+Prudential plc
+Manulife
+Sun Life
+Great Eastern
+FWD Group
+Jardine Matheson
+Swire
+CK Hutchison
+Henderson Land
+Sun Hung Kai
+New World Development
+Wharf
+Link REIT
+Hongkong Land
+MTR Corporation
+Cathay Pacific
+Singapore Airlines
+Emirates
+Qatar Airways
+Etihad
+Lufthansa
+Air France KLM
+IAG
+Rolls Royce Holdings
+Siemens Energy
+Vestas
+Orsted
+First Solar
+NextEra Energy
+Duke Energy
+Southern Company
+Exelon
+National Express Group
+Arriva
+Deutsche Bahn
+SNCF
+Eurostar
+Getlink
+Hitachi Rail
+Siemens Mobility
+Wabtec
+Trane Technologies
+Carrier
+Otis
+Johnson Controls
+Kone
+Schindler
+ThyssenKrupp
+ArcelorMittal
+Tata Steel
+Nippon Steel
+POSCO
+Alcoa
+Norsk Hydro
+Novelis
+Sibanye
+Teck Resources
+Freeport-McMoRan
+Newmont
+Barrick
+Nutrien
+Yara
+Mosaic
+Corteva
+Syngenta
+FMC Corporation
+Ecolab
+Air Liquide
+Air Products
+Nippon Paint
+AkzoNobel
+PPG Industries
+Sherwin-Williams
+RPM International
+Sika
+Holcim
+Heidelberg Materials
+CRH
+Cemex
+Saint-Gobain
+Kingspan
+Wienerberger
+Marshalls
+Ibstock
+Genuit
+Rexel
+Ferguson
+Grafton Group
+SIG plc
+Howdens
+Victoria plc

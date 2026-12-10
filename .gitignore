@@ -41,3 +41,5 @@ data/loreal.html
 data/verify_big.txt
 data/dry_big.txt
 data/big_verified.json
+data/g500_*.json
+data/g500_*.log
