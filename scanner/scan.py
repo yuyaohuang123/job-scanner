@@ -19,6 +19,7 @@ import requests
 import yaml
 
 from . import filters, store
+from .http import PoliteSession
 from .adapters import build as build_adapter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -100,7 +101,9 @@ def scan_firm(firm, session, delay, known=None):
 
 
 def run(config, only_firm=None, dry_run=False):
-    session = requests.Session()
+    # Paced per provider, not per firm: ~60 of these firms share Workday's
+    # servers, so a plain session walks the config fast enough to get 429'd.
+    session = PoliteSession(min_interval=(config.get("defaults") or {}).get("min_interval", 1.2))
     delay = (config.get("defaults") or {}).get("delay", 1.0)
 
     scanned = {}
@@ -137,6 +140,9 @@ def run(config, only_firm=None, dry_run=False):
     new_items, closed_items = store.reconcile(current, scanned, scanned_firms)
 
     print("\n" + "=" * 60)
+    if getattr(session, "retries_made", 0):
+        print(f"throttle: {session.retries_made} retries, "
+              f"{session.throttle_waits:.0f}s spent pacing")
     print(f"matched:  {len(scanned)} listings across {len(scanned_firms)} firm(s)")
     print(f"new:      {len(new_items)}")
     print(f"closed:   {len(closed_items)}")

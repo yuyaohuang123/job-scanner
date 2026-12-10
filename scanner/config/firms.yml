@@ -17,7 +17,8 @@
 #           Consulting Group, not Boston.
 
 defaults:
-  delay: 1.0
+  delay: 0.2        # adapters; provider pacing does the real work
+  min_interval: 1.2  # seconds between calls to the same provider
   regions: [uk, china, hong-kong]
   categories: [internship, placement]
 
@@ -553,7 +554,7 @@ firms:
   - { name: SumUp,                        tier: Fintech,         platform: greenhouse,      enabled: true, board: sumup }
   - { name: GoCardless,                   tier: Fintech,         platform: greenhouse,      enabled: true, board: gocardless }
   - { name: Form3,                        tier: Fintech,         platform: greenhouse,      enabled: true, board: form3 }
-  - { name: TrueLayer,                    tier: Fintech,         platform: greenhouse,      enabled: true, board: truelayer }
+  - { name: TrueLayer,                    tier: Fintech,         platform: greenhouse,      enabled: false, board: truelayer }  # board 404s since Dec 2026
   - { name: Adyen,                        tier: Fintech,         platform: greenhouse,      enabled: true, board: adyen }
   - { name: ComplyAdvantage,              tier: Fintech,         platform: greenhouse,      enabled: true, board: complyadvantage }
   - { name: Freetrade,                    tier: Fintech,         platform: ashby,           enabled: true, board: freetrade }
