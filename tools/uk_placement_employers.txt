@@ -1,0 +1,198 @@
+# Well-known UK industrial-placement / summer-internship employers, to audit
+# coverage against. Mix of covered and uncovered on purpose.
+Muller
+Arla Foods
+Nestle
+Mondelez
+Kraft Heinz
+Mars
+PepsiCo
+Kellanova
+General Mills
+Danone
+Reckitt
+Haleon
+Unilever
+Procter and Gamble
+L Oreal
+Coty
+Estee Lauder
+Britvic
+Coca-Cola Europacific Partners
+Diageo
+Heineken
+Carlsberg
+Molson Coors
+Bacardi
+Warburtons
+Greencore
+Bakkavor
+2 Sisters Food Group
+Cargill
+ADM
+Tate and Lyle
+Associated British Foods
+Premier Foods
+Pladis
+Ferrero
+Lindt
+Jaguar Land Rover
+Nissan
+Toyota
+Honda
+Ford
+Bentley Motors
+Aston Martin
+McLaren
+Caterpillar
+JCB
+Cummins
+Bosch
+Siemens
+Schneider Electric
+ABB
+Honeywell
+Emerson
+Rolls-Royce
+BAE Systems
+Leonardo
+Thales
+MBDA
+Babcock
+QinetiQ
+Airbus
+Boeing
+GKN Aerospace
+Safran
+Collins Aerospace
+Johnson Matthey
+Croda
+Victrex
+Synthomer
+Ineos
+BP
+Shell
+Centrica
+National Grid
+SSE
+EDF Energy
+E.ON
+Drax
+United Utilities
+Severn Trent
+Anglian Water
+Thames Water
+Yorkshire Water
+Northumbrian Water
+Wessex Water
+South West Water
+AstraZeneca
+GSK
+Pfizer
+MSD
+Novartis
+Roche
+Sanofi
+Bayer
+Takeda
+Johnson and Johnson
+Abbott
+Medtronic
+Smith and Nephew
+Vodafone
+BT
+Sky
+Virgin Media O2
+Three UK
+Tesco
+Sainsburys
+Marks and Spencer
+Asda
+Morrisons
+Aldi
+Lidl
+Waitrose
+John Lewis Partnership
+Co-op
+Boots
+Superdrug
+Next
+Primark
+Kingfisher
+Screwfix
+Travis Perkins
+Dunelm
+Currys
+Halfords
+Pets at Home
+Ocado
+Amazon
+Microsoft
+IBM
+Intel
+Cisco
+Dell Technologies
+HP
+Oracle
+SAP
+Salesforce
+Adobe
+Accenture
+Capgemini
+Atos
+Fujitsu
+CGI
+Leidos
+Lockheed Martin
+Northrop Grumman
+Balfour Beatty
+Kier
+Morgan Sindall
+Costain
+Skanska
+Laing O Rourke
+Mace Group
+Arup
+Mott MacDonald
+AECOM
+Jacobs
+WSP
+Turner and Townsend
+Network Rail
+National Highways
+Transport for London
+British Airways
+easyJet
+Jet2
+TUI
+Heathrow Airport
+DHL
+Maersk
+DSV
+Compass Group
+Whitbread
+IHG
+Marriott
+Hilton
+Disney
+Warner Bros Discovery
+Paramount
+ITV
+Channel 4
+WPP
+Publicis
+Dentsu
+Informa
+RELX
+Pearson
+Experian
+Equifax
+TransUnion
+Rolls Royce SMR
+Nationwide Building Society
+Royal Mail
+Serco
+Capita
+Mitie
+Rentokil
+Bunzl

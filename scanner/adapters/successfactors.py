@@ -81,14 +81,23 @@ class SuccessFactorsAdapter:
         href = link.get("href") or ""
         if href.startswith("/"):
             href = f"https://{self.firm['host']}{href}"
-        loc = row.select_one(".jobLocation")
+        # Templates differ between tenants: EY uses .jobLocation, Muller
+        # uses .jobFacility. Fall back to the slug, which carries the town
+        # ("/job/Skelmersdale-Team-Leader-ENG-WN8-9PS/...").
+        loc = row.select_one(".jobLocation, .jobFacility")
         # SuccessFactors ids sit in the URL: /ey/job/<City>/<Title>/<id>/
         id_match = re.search(r"/(\d+)/?$", href)
+        location = loc.get_text(" ", strip=True) if loc else ""
+        if not location:
+            slug = re.search(r"/job/([^/]+)/", href)
+            if slug:
+                location = slug.group(1).split("-")[0].replace("%20", " ")
+
         return {
             "source_id": id_match.group(1) if id_match else href,
             "title": " ".join(link.get_text(" ", strip=True).split()),
             "url": href,
-            "location": loc.get_text(" ", strip=True) if loc else "",
+            "location": location,
             "posted_on": "",
             "close_date": None,
             "time_type": "",

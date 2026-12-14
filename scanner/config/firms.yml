@@ -1193,3 +1193,16 @@ firms:
     tenant: pladis
     site: Pladis_Careers
     # McVitie's parent, UK-headquartered; UK cycle opens later.
+
+  - name: Muller UK & Ireland
+    tier: Corporate - FMCG
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: careers.muellergroup.com
+    site: Mueller_UK
+    countries: ["United Kingdom", ""]
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    # Runs a 13-month Industrial Placement Programme (July to July). Only
+    # the 2027 apprenticeships were live when added; the placement intake
+    # posts to this board when it opens.
