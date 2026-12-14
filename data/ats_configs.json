@@ -1,0 +1,325 @@
+[
+  {
+    "name": "Arla Foods",
+    "platform": "phenom",
+    "host": "jobs.arla.com",
+    "search_path": "gb/en/search-results"
+  },
+  {
+    "name": "Kellanova",
+    "platform": "successfactors",
+    "host": "jobs.kellanova.com",
+    "site": ""
+  },
+  {
+    "name": "Reckitt",
+    "platform": "successfactors",
+    "host": "careers.reckitt.com",
+    "site": ""
+  },
+  {
+    "name": "L Oreal",
+    "platform": "radancy",
+    "host": "careers.loreal.com",
+    "path_prefix": ""
+  },
+  {
+    "name": "Coty",
+    "platform": "successfactors",
+    "host": "careers.coty.com",
+    "site": ""
+  },
+  {
+    "name": "Britvic",
+    "platform": "successfactors",
+    "host": "careers.britvic.com",
+    "site": ""
+  },
+  {
+    "name": "Carlsberg",
+    "platform": "successfactors",
+    "host": "careers.carlsberg.com",
+    "site": ""
+  },
+  {
+    "name": "Molson Coors",
+    "platform": "phenom",
+    "host": "careers.molsoncoors.com",
+    "search_path": "gb/en/search-results"
+  },
+  {
+    "name": "Bakkavor",
+    "platform": "successfactors",
+    "host": "jobs.bakkavor.com",
+    "site": ""
+  },
+  {
+    "name": "Premier Foods",
+    "platform": "successfactors",
+    "host": "careers.premierfoods.co.uk",
+    "site": ""
+  },
+  {
+    "name": "Ferrero",
+    "platform": "successfactors",
+    "host": "jobs.ferrero.com",
+    "site": ""
+  },
+  {
+    "name": "Lindt",
+    "platform": "radancy",
+    "host": "jobs.lindt.co.uk",
+    "path_prefix": ""
+  },
+  {
+    "name": "Jaguar Land Rover",
+    "platform": "successfactors",
+    "host": "www.jaguarlandrovercareers.com",
+    "site": ""
+  },
+  {
+    "name": "Toyota",
+    "platform": "workday",
+    "host": "toyota.wd503.myworkdayjobs.com",
+    "tenant": "toyota",
+    "site": "TMNA"
+  },
+  {
+    "name": "Honda",
+    "platform": "phenom",
+    "host": "careers.honda.com",
+    "search_path": "us/en/search-results"
+  },
+  {
+    "name": "Aston Martin",
+    "platform": "phenom",
+    "host": "careers.astonmartin.com",
+    "search_path": "en/listing/search-results"
+  },
+  {
+    "name": "Bosch",
+    "platform": "smartrecruiters",
+    "board": "BoschGroup"
+  },
+  {
+    "name": "Siemens",
+    "platform": "avature",
+    "host": "jobs.siemens.com",
+    "portal": "en_US/externaljobs"
+  },
+  {
+    "name": "Emerson",
+    "platform": "oracle",
+    "host": "hdjq.fa.us2.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
+    "name": "QinetiQ",
+    "platform": "successfactors",
+    "host": "careers.qinetiq.com",
+    "site": ""
+  },
+  {
+    "name": "Collins Aerospace",
+    "platform": "phenom",
+    "host": "careers.rtx.com",
+    "search_path": "global/en/search-results"
+  },
+  {
+    "name": "BP",
+    "platform": "workday",
+    "host": "bpinternational.wd3.myworkdayjobs.com",
+    "tenant": "bpinternational",
+    "site": "bpCareers"
+  },
+  {
+    "name": "United Utilities",
+    "platform": "successfactors",
+    "host": "careers.unitedutilities.com",
+    "site": ""
+  },
+  {
+    "name": "Severn Trent",
+    "platform": "successfactors",
+    "host": "www.careers.severntrent.com",
+    "site": ""
+  },
+  {
+    "name": "MSD",
+    "platform": "workday",
+    "host": "msd.wd5.myworkdayjobs.com",
+    "tenant": "msd",
+    "site": "SearchJobs"
+  },
+  {
+    "name": "Roche",
+    "platform": "phenom",
+    "host": "careers.roche.com",
+    "search_path": "global/en/search-results"
+  },
+  {
+    "name": "Bayer",
+    "platform": "workday",
+    "host": "bayer.wd103.myworkdayjobs.com",
+    "tenant": "bayer",
+    "site": "Bayer_External_Career_Site"
+  },
+  {
+    "name": "Takeda",
+    "platform": "radancy",
+    "host": "jobs.takeda.com",
+    "path_prefix": ""
+  },
+  {
+    "name": "Vodafone",
+    "platform": "successfactors",
+    "host": "opportunities.vodafone.com",
+    "site": ""
+  },
+  {
+    "name": "BT",
+    "platform": "successfactors",
+    "host": "jobs.bt.com",
+    "site": ""
+  },
+  {
+    "name": "Virgin Media O2",
+    "platform": "avature",
+    "host": "jobs.virginmediao2.co.uk",
+    "portal": "en_US/careersmarketplace"
+  },
+  {
+    "name": "Tesco",
+    "platform": "avature",
+    "host": "careers.tesco.com",
+    "portal": "en_GB/careers"
+  },
+  {
+    "name": "Primark",
+    "platform": "radancy",
+    "host": "careers.primark.com",
+    "path_prefix": ""
+  },
+  {
+    "name": "HP",
+    "platform": "eightfold",
+    "host": "jobs.hp.com",
+    "domain": "hp.com"
+  },
+  {
+    "name": "SAP",
+    "platform": "phenom",
+    "host": "jobs.sap.com",
+    "search_path": "media/hltbxpow/search-results"
+  },
+  {
+    "name": "Adobe",
+    "platform": "phenom",
+    "host": "careers.adobe.com",
+    "search_path": "us/en/search-results"
+  },
+  {
+    "name": "Accenture",
+    "platform": "workday",
+    "host": "accenture.wd103.myworkdayjobs.com",
+    "tenant": "accenture",
+    "site": "AccentureCareers"
+  },
+  {
+    "name": "Fujitsu",
+    "platform": "successfactors",
+    "host": "www.jobs.global.fujitsu.com",
+    "site": ""
+  },
+  {
+    "name": "Lockheed Martin",
+    "platform": "eightfold",
+    "host": "www.lockheedmartin.com",
+    "domain": "air"
+  },
+  {
+    "name": "Northrop Grumman",
+    "platform": "eightfold",
+    "host": "jobs.northropgrumman.com",
+    "domain": "ngc.com"
+  },
+  {
+    "name": "Mace Group",
+    "platform": "phenom",
+    "host": "careers.macegroup.com",
+    "search_path": "gb/en/search-results"
+  },
+  {
+    "name": "DHL",
+    "platform": "phenom",
+    "host": "careers.dhl.com",
+    "search_path": "global/en/search-results"
+  },
+  {
+    "name": "DSV",
+    "platform": "successfactors",
+    "host": "jobs.dsv.com",
+    "site": ""
+  },
+  {
+    "name": "Marriott",
+    "platform": "oracle",
+    "host": "ejwl.fa.us2.oraclecloud.com",
+    "site": "CX"
+  },
+  {
+    "name": "Hilton",
+    "platform": "oracle",
+    "host": "efet.fa.us2.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
+    "name": "Warner Bros Discovery",
+    "platform": "phenom",
+    "host": "careers.wbd.com:443",
+    "search_path": "global/en/search-results"
+  },
+  {
+    "name": "Paramount",
+    "platform": "successfactors",
+    "host": "careers.paramount.com",
+    "site": ""
+  },
+  {
+    "name": "ITV",
+    "platform": "oracle",
+    "host": "fa-euup-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
+    "name": "Dentsu",
+    "platform": "workday",
+    "host": "dentsuaegis.wd3.myworkdayjobs.com",
+    "tenant": "dentsuaegis",
+    "site": "DAN_GLOBAL"
+  },
+  {
+    "name": "Informa",
+    "platform": "smartrecruiters",
+    "board": "InformaGroupPlc"
+  },
+  {
+    "name": "Pearson",
+    "platform": "oracle",
+    "host": "hccz.fa.em3.oraclecloud.com",
+    "site": "CX_2"
+  },
+  {
+    "name": "Nationwide Building Society",
+    "platform": "workday",
+    "host": "nationwide.wd1.myworkdayjobs.com",
+    "tenant": "nationwide",
+    "site": "Nationwide_Career"
+  },
+  {
+    "name": "Serco",
+    "platform": "phenom",
+    "host": "careers.serco.com",
+    "search_path": "gb/en/search-results"
+  }
+]

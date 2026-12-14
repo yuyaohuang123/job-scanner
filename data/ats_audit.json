@@ -1,0 +1,1178 @@
+[
+  {
+    "name": "Muller",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.muller.co.uk/"
+  },
+  {
+    "name": "Arla Foods",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://jobs.arla.com/gb/en"
+  },
+  {
+    "name": "Nestle",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Mondelez",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.mondelezinternational.com:443/"
+  },
+  {
+    "name": "Kraft Heinz",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.kraftheinzcompany.com"
+  },
+  {
+    "name": "Mars",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.mars.com/uk/en"
+  },
+  {
+    "name": "PepsiCo",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://www.pepsicojobs.com/main/"
+  },
+  {
+    "name": "Kellanova",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.kellanova.com/"
+  },
+  {
+    "name": "General Mills",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.careers.generalmills.com/"
+  },
+  {
+    "name": "Danone",
+    "status": "unsupported",
+    "platform": "icims",
+    "url": "https://careers.danone.com/en-global/home.html"
+  },
+  {
+    "name": "Reckitt",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.reckitt.com/"
+  },
+  {
+    "name": "Haleon",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://careers.haleon.com/careers"
+  },
+  {
+    "name": "Unilever",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://careers.unilever.com/en"
+  },
+  {
+    "name": "Procter and Gamble",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "L Oreal",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://careers.loreal.com/en"
+  },
+  {
+    "name": "Coty",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.coty.com/"
+  },
+  {
+    "name": "Estee Lauder",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Britvic",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.britvic.com/"
+  },
+  {
+    "name": "Coca-Cola Europacific Partners",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.coca-cola.com/gb/en"
+  },
+  {
+    "name": "Diageo",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.diageo.com/en/careers"
+  },
+  {
+    "name": "Heineken",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.heineken.com/gb/en/agegateway?returnUrl=%2fcareers"
+  },
+  {
+    "name": "Carlsberg",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.carlsberg.com/"
+  },
+  {
+    "name": "Molson Coors",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.molsoncoors.com/gb/en"
+  },
+  {
+    "name": "Bacardi",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Warburtons",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.warburtons.com/careers"
+  },
+  {
+    "name": "Greencore",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.careers.greencore.com/"
+  },
+  {
+    "name": "Bakkavor",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.bakkavor.com/"
+  },
+  {
+    "name": "2 Sisters Food Group",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Cargill",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.cargill.com/en"
+  },
+  {
+    "name": "ADM",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.e-adm.com/"
+  },
+  {
+    "name": "Tate and Lyle",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Associated British Foods",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.associated.co.uk/careers"
+  },
+  {
+    "name": "Premier Foods",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.premierfoods.co.uk/"
+  },
+  {
+    "name": "Pladis",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Ferrero",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.ferrero.com/"
+  },
+  {
+    "name": "Lindt",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://jobs.lindt.co.uk/"
+  },
+  {
+    "name": "Jaguar Land Rover",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.jlr.com/"
+  },
+  {
+    "name": "Nissan",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.nissanmotor.jobs:443/amie/"
+  },
+  {
+    "name": "Toyota",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://careers.toyota.com/us/en"
+  },
+  {
+    "name": "Honda",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.honda.com/us/en"
+  },
+  {
+    "name": "Ford",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://www.careers.ford.com/en"
+  },
+  {
+    "name": "Bentley Motors",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.bentleymotors.com/"
+  },
+  {
+    "name": "Aston Martin",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.astonmartin.com/en/listing/"
+  },
+  {
+    "name": "McLaren",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.mclaren.com/"
+  },
+  {
+    "name": "Caterpillar",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.caterpillar.com/en/"
+  },
+  {
+    "name": "JCB",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.jcb.com/"
+  },
+  {
+    "name": "Cummins",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.cummins.com/en-eu/careers"
+  },
+  {
+    "name": "Bosch",
+    "status": "supported",
+    "platform": "smartrecruiters",
+    "url": "https://jobs.bosch.com/en"
+  },
+  {
+    "name": "Siemens",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://jobs.siemens.com/en_US/externaljobs"
+  },
+  {
+    "name": "Schneider Electric",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://schneiderjobs.com"
+  },
+  {
+    "name": "ABB",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.abb/global/en"
+  },
+  {
+    "name": "Honeywell",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.honeywell.com/en/sites/Honeywell"
+  },
+  {
+    "name": "Emerson",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://www.emerson.com/en/corporate/careers"
+  },
+  {
+    "name": "Rolls-Royce",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "BAE Systems",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.baesystems.com/"
+  },
+  {
+    "name": "Leonardo",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.leonardo.com/en/careers"
+  },
+  {
+    "name": "Thales",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.thales.com/careers"
+  },
+  {
+    "name": "MBDA",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Babcock",
+    "status": "unsupported",
+    "platform": "eploy",
+    "url": "https://www.babcock.com/home/about/corporate/careers"
+  },
+  {
+    "name": "QinetiQ",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.qinetiq.com/"
+  },
+  {
+    "name": "Airbus",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.airbus.com/careers"
+  },
+  {
+    "name": "Boeing",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://jobs.boeing.com/"
+  },
+  {
+    "name": "GKN Aerospace",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.gknaerospace.com/"
+  },
+  {
+    "name": "Safran",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.safran.com/en-gb/careers"
+  },
+  {
+    "name": "Collins Aerospace",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.rtx.com/global/en/collins-aerospace"
+  },
+  {
+    "name": "Johnson Matthey",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Croda",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.croda.com/en-gb/careers"
+  },
+  {
+    "name": "Victrex",
+    "status": "unsupported",
+    "platform": "teamtailor",
+    "url": "https://careers.victrex.com/"
+  },
+  {
+    "name": "Synthomer",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.synthomer.com/careers"
+  },
+  {
+    "name": "Ineos",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.ineos.com/"
+  },
+  {
+    "name": "BP",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://careers.bp.com/"
+  },
+  {
+    "name": "Shell",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://shell.wd3.myworkdayjobs.com/shellcareers"
+  },
+  {
+    "name": "Centrica",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.lifeatcentrica.com/"
+  },
+  {
+    "name": "National Grid",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://jobs.nationalgrid.com/uk"
+  },
+  {
+    "name": "SSE",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.sse.com/"
+  },
+  {
+    "name": "EDF Energy",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.edfenergy.com/"
+  },
+  {
+    "name": "E.ON",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.eon.com/en"
+  },
+  {
+    "name": "Drax",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://www.drax.com/careers/"
+  },
+  {
+    "name": "United Utilities",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.unitedutilities.com/"
+  },
+  {
+    "name": "Severn Trent",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://www.careers.severntrent.com/"
+  },
+  {
+    "name": "Anglian Water",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.anglianwater.co.uk/careers"
+  },
+  {
+    "name": "Thames Water",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.thameswater.co.uk/"
+  },
+  {
+    "name": "Yorkshire Water",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.yorkshirewater.com/careers"
+  },
+  {
+    "name": "Northumbrian Water",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://www.northumbrianwater.co.uk/careers"
+  },
+  {
+    "name": "Wessex Water",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.ytluk.co.uk/wessex-water/"
+  },
+  {
+    "name": "South West Water",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.nexuswatergroup.com/careers/"
+  },
+  {
+    "name": "AstraZeneca",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://careers.astrazeneca.com/"
+  },
+  {
+    "name": "GSK",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://jobs.gsk.com/gb/en"
+  },
+  {
+    "name": "Pfizer",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.pfizer.co.uk/careers"
+  },
+  {
+    "name": "MSD",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://jobs.msd.com/gb/en"
+  },
+  {
+    "name": "Novartis",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.novartis.com/careers"
+  },
+  {
+    "name": "Roche",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.roche.com/global/en"
+  },
+  {
+    "name": "Sanofi",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://jobs.sanofi.com/en"
+  },
+  {
+    "name": "Bayer",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://jobs.bayer.com/"
+  },
+  {
+    "name": "Takeda",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://jobs.takeda.com/"
+  },
+  {
+    "name": "Johnson and Johnson",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Abbott",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.jobs.abbott/us/en"
+  },
+  {
+    "name": "Medtronic",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.medtronic.com/careers"
+  },
+  {
+    "name": "Smith and Nephew",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.smith-nephew.com/en-gb/careers"
+  },
+  {
+    "name": "Vodafone",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.vodafone.com/"
+  },
+  {
+    "name": "BT",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.bt.com/"
+  },
+  {
+    "name": "Sky",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.sky.com/"
+  },
+  {
+    "name": "Virgin Media O2",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://jobs.virginmediao2.co.uk/en_US/careersmarketplace"
+  },
+  {
+    "name": "Three UK",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.vodafone.com/uk/"
+  },
+  {
+    "name": "Tesco",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://careers.tesco.com/en_GB/careers"
+  },
+  {
+    "name": "Sainsburys",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Marks and Spencer",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.marksspencer.com/careers"
+  },
+  {
+    "name": "Asda",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Morrisons",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Aldi",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Lidl",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.lidl.com/"
+  },
+  {
+    "name": "Waitrose",
+    "status": "blocked",
+    "platform": null,
+    "url": "https://www.waitrose.com/careers"
+  },
+  {
+    "name": "John Lewis Partnership",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Co-op",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.coop.com/"
+  },
+  {
+    "name": "Boots",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.boots.com/careers"
+  },
+  {
+    "name": "Superdrug",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Next",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.apple.com?cid=oas-us-domains-next.com"
+  },
+  {
+    "name": "Primark",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://careers.primark.com/en"
+  },
+  {
+    "name": "Kingfisher",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.kingfisher.com/"
+  },
+  {
+    "name": "Screwfix",
+    "status": "unsupported",
+    "platform": "icims",
+    "url": "https://jobs.screwfix.com/"
+  },
+  {
+    "name": "Travis Perkins",
+    "status": "unsupported",
+    "platform": "eploy",
+    "url": "https://www.travisperkins.co.uk/careers"
+  },
+  {
+    "name": "Dunelm",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Currys",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Halfords",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Pets at Home",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Ocado",
+    "status": "unsupported",
+    "platform": "teamtailor",
+    "url": "https://careers.ocadoretail.com/"
+  },
+  {
+    "name": "Amazon",
+    "status": "unsupported",
+    "platform": "eploy",
+    "url": "https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Famazon.jobs%2F"
+  },
+  {
+    "name": "Microsoft",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://careers.microsoft.com/v2/global/en/home.html"
+  },
+  {
+    "name": "IBM",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.ibm.com/en_US/careers"
+  },
+  {
+    "name": "Intel",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Cisco",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.cisco.com/global/en"
+  },
+  {
+    "name": "Dell Technologies",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers"
+  },
+  {
+    "name": "HP",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://jobs.hp.com/"
+  },
+  {
+    "name": "Oracle",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.oracle.com/en/sites/jobsearch"
+  },
+  {
+    "name": "SAP",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://jobs.sap.com/en/"
+  },
+  {
+    "name": "Salesforce",
+    "status": "unsupported",
+    "platform": "eploy",
+    "url": "https://www.salesforce.com/company/careers/?bc=OTH"
+  },
+  {
+    "name": "Adobe",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.adobe.com/us/en"
+  },
+  {
+    "name": "Accenture",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.accenture.com/gb-en/careers?country=GB"
+  },
+  {
+    "name": "Capgemini",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.capgemini.com/"
+  },
+  {
+    "name": "Atos",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Fujitsu",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://global.fujitsu/en-us/careers"
+  },
+  {
+    "name": "CGI",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.cgi.com/en/careers"
+  },
+  {
+    "name": "Leidos",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Lockheed Martin",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://www.lockheedmartin.com/en-us/careers/index.html"
+  },
+  {
+    "name": "Northrop Grumman",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://jobs.northropgrumman.com/careers"
+  },
+  {
+    "name": "Balfour Beatty",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.balfourbeatty.com:443/careers/careers-at-balfour-beatty"
+  },
+  {
+    "name": "Kier",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.kier.co.uk/"
+  },
+  {
+    "name": "Morgan Sindall",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.perfectdomains.co.uk/domain?d=www.morgan.co.uk&ref=3"
+  },
+  {
+    "name": "Costain",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.costain.com/en/sites/Costain"
+  },
+  {
+    "name": "Skanska",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.skanska.com/uk/en-gb/careers"
+  },
+  {
+    "name": "Laing O Rourke",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.laingorourke.com/"
+  },
+  {
+    "name": "Mace Group",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.macegroup.com/gb/en"
+  },
+  {
+    "name": "Arup",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.arup.com/"
+  },
+  {
+    "name": "Mott MacDonald",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.mott.com/careers"
+  },
+  {
+    "name": "AECOM",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://aecom.com/careers/"
+  },
+  {
+    "name": "Jacobs",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.jacobs.com/"
+  },
+  {
+    "name": "WSP",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.wsp.com/careers"
+  },
+  {
+    "name": "Turner and Townsend",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.turnertownsend.co.uk/careers"
+  },
+  {
+    "name": "Network Rail",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.networkrail.co.uk/careers"
+  },
+  {
+    "name": "National Highways",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.nationalhighways.com/careers"
+  },
+  {
+    "name": "Transport for London",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.transportforlondon.co.uk/careers"
+  },
+  {
+    "name": "British Airways",
+    "status": "blocked",
+    "platform": null,
+    "url": "https://www.britishairways.com/careers"
+  },
+  {
+    "name": "easyJet",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.easyjet.com/en"
+  },
+  {
+    "name": "Jet2",
+    "status": "blocked",
+    "platform": null,
+    "url": "https://www.jet2.com/careers"
+  },
+  {
+    "name": "TUI",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Heathrow Airport",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://www.heathrow.com/company/careers"
+  },
+  {
+    "name": "DHL",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.dhl.com/global/en"
+  },
+  {
+    "name": "Maersk",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.maersk.com/careers/"
+  },
+  {
+    "name": "DSV",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.dsv.com/"
+  },
+  {
+    "name": "Compass Group",
+    "status": "unsupported",
+    "platform": "eploy",
+    "url": "https://www.compass.com/careers/"
+  },
+  {
+    "name": "Whitbread",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "IHG",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Marriott",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.marriott.com/"
+  },
+  {
+    "name": "Hilton",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://jobs.hilton.com/"
+  },
+  {
+    "name": "Disney",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://join.disneycareers.com/global/en"
+  },
+  {
+    "name": "Warner Bros Discovery",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.wbd.com:443/global/en"
+  },
+  {
+    "name": "Paramount",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.paramount.com/"
+  },
+  {
+    "name": "ITV",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.itv.com/"
+  },
+  {
+    "name": "Channel 4",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.channel4.com/"
+  },
+  {
+    "name": "WPP",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.wpp.com/en/careers"
+  },
+  {
+    "name": "Publicis",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Dentsu",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.dentsu.com/careers"
+  },
+  {
+    "name": "Informa",
+    "status": "supported",
+    "platform": "smartrecruiters",
+    "url": "https://careers.smartrecruiters.com/InformaGroupPlc/"
+  },
+  {
+    "name": "RELX",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.relx.com/careers"
+  },
+  {
+    "name": "Pearson",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://pearson.jobs/"
+  },
+  {
+    "name": "Experian",
+    "status": "supported",
+    "platform": "smartrecruiters",
+    "url": "https://jobs.experian.com/jobs"
+  },
+  {
+    "name": "Equifax",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.equifax.com/en/"
+  },
+  {
+    "name": "TransUnion",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Rolls Royce SMR",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.rolls.com/"
+  },
+  {
+    "name": "Nationwide Building Society",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://careers.nationwide.com/"
+  },
+  {
+    "name": "Royal Mail",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://www.domains.co.uk"
+  },
+  {
+    "name": "Serco",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.serco.com/gb/en"
+  },
+  {
+    "name": "Capita",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  },
+  {
+    "name": "Mitie",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://careers.mitie.com/"
+  },
+  {
+    "name": "Rentokil",
+    "status": "unknown-platform",
+    "platform": null,
+    "url": "https://jobs.rentokil-initial.co.uk/"
+  },
+  {
+    "name": "Bunzl",
+    "status": "not-found",
+    "platform": null,
+    "url": null
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "name": "Arla Foods",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://jobs.arla.com/gb/en"
+  },
+  {
+    "name": "PepsiCo",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://www.pepsicojobs.com/main/"
+  },
+  {
+    "name": "Kellanova",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.kellanova.com/"
+  },
+  {
+    "name": "Reckitt",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.reckitt.com/"
+  },
+  {
+    "name": "L Oreal",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://careers.loreal.com/en"
+  },
+  {
+    "name": "Coty",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.coty.com/"
+  },
+  {
+    "name": "Britvic",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.britvic.com/"
+  },
+  {
+    "name": "Carlsberg",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.carlsberg.com/"
+  },
+  {
+    "name": "Molson Coors",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.molsoncoors.com/gb/en"
+  },
+  {
+    "name": "Bakkavor",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.bakkavor.com/"
+  },
+  {
+    "name": "Cargill",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.cargill.com/en"
+  },
+  {
+    "name": "Premier Foods",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.premierfoods.co.uk/"
+  },
+  {
+    "name": "Ferrero",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.ferrero.com/"
+  },
+  {
+    "name": "Lindt",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://jobs.lindt.co.uk/"
+  },
+  {
+    "name": "Jaguar Land Rover",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.jlr.com/"
+  },
+  {
+    "name": "Toyota",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://careers.toyota.com/us/en"
+  },
+  {
+    "name": "Honda",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.honda.com/us/en"
+  },
+  {
+    "name": "Aston Martin",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.astonmartin.com/en/listing/"
+  },
+  {
+    "name": "Bosch",
+    "status": "supported",
+    "platform": "smartrecruiters",
+    "url": "https://jobs.bosch.com/en"
+  },
+  {
+    "name": "Siemens",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://jobs.siemens.com/en_US/externaljobs"
+  },
+  {
+    "name": "Schneider Electric",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://schneiderjobs.com"
+  },
+  {
+    "name": "Emerson",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://www.emerson.com/en/corporate/careers"
+  },
+  {
+    "name": "QinetiQ",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.qinetiq.com/"
+  },
+  {
+    "name": "GKN Aerospace",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.gknaerospace.com/"
+  },
+  {
+    "name": "Collins Aerospace",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.rtx.com/global/en/collins-aerospace"
+  },
+  {
+    "name": "BP",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://careers.bp.com/"
+  },
+  {
+    "name": "E.ON",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.eon.com/en"
+  },
+  {
+    "name": "Drax",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://www.drax.com/careers/"
+  },
+  {
+    "name": "United Utilities",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.unitedutilities.com/"
+  },
+  {
+    "name": "Severn Trent",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://www.careers.severntrent.com/"
+  },
+  {
+    "name": "Northumbrian Water",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://www.northumbrianwater.co.uk/careers"
+  },
+  {
+    "name": "MSD",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://jobs.msd.com/gb/en"
+  },
+  {
+    "name": "Roche",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.roche.com/global/en"
+  },
+  {
+    "name": "Bayer",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://jobs.bayer.com/"
+  },
+  {
+    "name": "Takeda",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://jobs.takeda.com/"
+  },
+  {
+    "name": "Vodafone",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.vodafone.com/"
+  },
+  {
+    "name": "BT",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.bt.com/"
+  },
+  {
+    "name": "Virgin Media O2",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://jobs.virginmediao2.co.uk/en_US/careersmarketplace"
+  },
+  {
+    "name": "Tesco",
+    "status": "supported",
+    "platform": "avature",
+    "url": "https://careers.tesco.com/en_GB/careers"
+  },
+  {
+    "name": "Lidl",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.lidl.com/"
+  },
+  {
+    "name": "Primark",
+    "status": "supported",
+    "platform": "radancy",
+    "url": "https://careers.primark.com/en"
+  },
+  {
+    "name": "Microsoft",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://careers.microsoft.com/v2/global/en/home.html"
+  },
+  {
+    "name": "HP",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://jobs.hp.com/"
+  },
+  {
+    "name": "Oracle",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.oracle.com/en/sites/jobsearch"
+  },
+  {
+    "name": "SAP",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://jobs.sap.com/en/"
+  },
+  {
+    "name": "Adobe",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.adobe.com/us/en"
+  },
+  {
+    "name": "Accenture",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.accenture.com/gb-en/careers?country=GB"
+  },
+  {
+    "name": "Capgemini",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.capgemini.com/"
+  },
+  {
+    "name": "Fujitsu",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://global.fujitsu/en-us/careers"
+  },
+  {
+    "name": "Lockheed Martin",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://www.lockheedmartin.com/en-us/careers/index.html"
+  },
+  {
+    "name": "Northrop Grumman",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://jobs.northropgrumman.com/careers"
+  },
+  {
+    "name": "Costain",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.costain.com/en/sites/Costain"
+  },
+  {
+    "name": "Mace Group",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.macegroup.com/gb/en"
+  },
+  {
+    "name": "easyJet",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.easyjet.com/en"
+  },
+  {
+    "name": "Heathrow Airport",
+    "status": "supported",
+    "platform": "eightfold",
+    "url": "https://www.heathrow.com/company/careers"
+  },
+  {
+    "name": "DHL",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.dhl.com/global/en"
+  },
+  {
+    "name": "DSV",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://jobs.dsv.com/"
+  },
+  {
+    "name": "Marriott",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.marriott.com/"
+  },
+  {
+    "name": "Hilton",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://jobs.hilton.com/"
+  },
+  {
+    "name": "Warner Bros Discovery",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.wbd.com:443/global/en"
+  },
+  {
+    "name": "Paramount",
+    "status": "supported",
+    "platform": "successfactors",
+    "url": "https://careers.paramount.com/"
+  },
+  {
+    "name": "ITV",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://careers.itv.com/"
+  },
+  {
+    "name": "Dentsu",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://www.dentsu.com/careers"
+  },
+  {
+    "name": "Informa",
+    "status": "supported",
+    "platform": "smartrecruiters",
+    "url": "https://careers.smartrecruiters.com/InformaGroupPlc/"
+  },
+  {
+    "name": "Pearson",
+    "status": "supported",
+    "platform": "oracle",
+    "url": "https://pearson.jobs/"
+  },
+  {
+    "name": "Nationwide Building Society",
+    "status": "supported",
+    "platform": "workday",
+    "url": "https://careers.nationwide.com/"
+  },
+  {
+    "name": "Serco",
+    "status": "supported",
+    "platform": "phenom",
+    "url": "https://careers.serco.com/gb/en"
+  }
+]

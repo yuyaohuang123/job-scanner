@@ -1,0 +1,198 @@
+blocked          None             British Airways              https://www.britishairways.com/careers
+blocked          None             Jet2                         https://www.jet2.com/careers
+blocked          None             Waitrose                     https://www.waitrose.com/careers
+not-found        None             2 Sisters Food Group         
+not-found        None             Aldi                         
+not-found        None             Asda                         
+not-found        None             Atos                         
+not-found        None             Bacardi                      
+not-found        None             Bunzl                        
+not-found        None             Capita                       
+not-found        None             Currys                       
+not-found        None             Dunelm                       
+not-found        None             Estee Lauder                 
+not-found        None             Halfords                     
+not-found        None             IHG                          
+not-found        None             Intel                        
+not-found        None             John Lewis Partnership       
+not-found        None             Johnson Matthey              
+not-found        None             Johnson and Johnson          
+not-found        None             Leidos                       
+not-found        None             MBDA                         
+not-found        None             Morrisons                    
+not-found        None             Nestle                       
+not-found        None             Pets at Home                 
+not-found        None             Pladis                       
+not-found        None             Procter and Gamble           
+not-found        None             Publicis                     
+not-found        None             Rolls-Royce                  
+not-found        None             Sainsburys                   
+not-found        None             Superdrug                    
+not-found        None             TUI                          
+not-found        None             Tate and Lyle                
+not-found        None             TransUnion                   
+not-found        None             Whitbread                    
+supported        phenom           ABB                          https://careers.abb/global/en
+supported        workday          Abbott                       https://www.jobs.abbott/us/en
+supported        workday          Accenture                    https://www.accenture.com/gb-en/careers?country=GB
+supported        phenom           Adobe                        https://careers.adobe.com/us/en
+supported        phenom           Arla Foods                   https://jobs.arla.com/gb/en
+supported        phenom           Aston Martin                 https://careers.astonmartin.com/en/listing/
+supported        eightfold        AstraZeneca                  https://careers.astrazeneca.com/
+supported        workday          BP                           https://careers.bp.com/
+supported        successfactors   BT                           https://jobs.bt.com/
+supported        successfactors   Bakkavor                     https://careers.bakkavor.com/
+supported        workday          Bayer                        https://jobs.bayer.com/
+supported        successfactors   Bentley Motors               https://careers.bentleymotors.com/
+supported        workday          Boeing                       https://jobs.boeing.com/
+supported        smartrecruiters  Bosch                        https://jobs.bosch.com/en
+supported        successfactors   Britvic                      https://careers.britvic.com/
+supported        successfactors   Capgemini                    https://careers.capgemini.com/
+supported        successfactors   Cargill                      https://careers.cargill.com/en
+supported        successfactors   Carlsberg                    https://careers.carlsberg.com/
+supported        phenom           Cisco                        https://careers.cisco.com/global/en
+supported        phenom           Collins Aerospace            https://careers.rtx.com/global/en/collins-aerospace
+supported        oracle           Costain                      https://careers.costain.com/en/sites/Costain
+supported        successfactors   Coty                         https://careers.coty.com/
+supported        phenom           DHL                          https://careers.dhl.com/global/en
+supported        successfactors   DSV                          https://jobs.dsv.com/
+supported        workday          Dentsu                       https://www.dentsu.com/careers
+supported        workday          Diageo                       https://www.diageo.com/en/careers
+supported        phenom           Disney                       https://join.disneycareers.com/global/en
+supported        phenom           Drax                         https://www.drax.com/careers/
+supported        successfactors   E.ON                         https://jobs.eon.com/en
+supported        oracle           Emerson                      https://www.emerson.com/en/corporate/careers
+supported        smartrecruiters  Experian                     https://jobs.experian.com/jobs
+supported        successfactors   Ferrero                      https://jobs.ferrero.com/
+supported        radancy          Ford                         https://www.careers.ford.com/en
+supported        successfactors   Fujitsu                      https://global.fujitsu/en-us/careers
+supported        successfactors   GKN Aerospace                https://careers.gknaerospace.com/
+supported        phenom           GSK                          https://jobs.gsk.com/gb/en
+supported        workday          General Mills                https://www.careers.generalmills.com/
+supported        eightfold        HP                           https://jobs.hp.com/
+supported        eightfold        Haleon                       https://careers.haleon.com/careers
+supported        eightfold        Heathrow Airport             https://www.heathrow.com/company/careers
+supported        oracle           Hilton                       https://jobs.hilton.com/
+supported        phenom           Honda                        https://careers.honda.com/us/en
+supported        phenom           Honeywell                    https://careers.honeywell.com/en/sites/Honeywell
+supported        oracle           ITV                          https://careers.itv.com/
+supported        smartrecruiters  Informa                      https://careers.smartrecruiters.com/InformaGroupPlc/
+supported        successfactors   Jaguar Land Rover            https://careers.jlr.com/
+supported        successfactors   Kellanova                    https://jobs.kellanova.com/
+supported        radancy          L Oreal                      https://careers.loreal.com/en
+supported        successfactors   Lidl                         https://careers.lidl.com/
+supported        radancy          Lindt                        https://jobs.lindt.co.uk/
+supported        eightfold        Lockheed Martin              https://www.lockheedmartin.com/en-us/careers/index.html
+supported        workday          MSD                          https://jobs.msd.com/gb/en
+supported        phenom           Mace Group                   https://careers.macegroup.com/gb/en
+supported        oracle           Marriott                     https://careers.marriott.com/
+supported        phenom           Mars                         https://careers.mars.com/uk/en
+supported        eightfold        Microsoft                    https://careers.microsoft.com/v2/global/en/home.html
+supported        phenom           Molson Coors                 https://careers.molsoncoors.com/gb/en
+supported        successfactors   Muller                       https://careers.muller.co.uk/
+supported        workday          Nationwide Building Society  https://careers.nationwide.com/
+supported        eightfold        Northrop Grumman             https://jobs.northropgrumman.com/careers
+supported        phenom           Northumbrian Water           https://www.northumbrianwater.co.uk/careers
+supported        workday          Novartis                     https://www.novartis.com/careers
+supported        oracle           Oracle                       https://careers.oracle.com/en/sites/jobsearch
+supported        successfactors   Paramount                    https://careers.paramount.com/
+supported        oracle           Pearson                      https://pearson.jobs/
+supported        avature          PepsiCo                      https://www.pepsicojobs.com/main/
+supported        workday          Pfizer                       https://www.pfizer.co.uk/careers
+supported        successfactors   Premier Foods                https://careers.premierfoods.co.uk/
+supported        radancy          Primark                      https://careers.primark.com/en
+supported        successfactors   QinetiQ                      https://careers.qinetiq.com/
+supported        successfactors   Reckitt                      https://careers.reckitt.com/
+supported        phenom           Roche                        https://careers.roche.com/global/en
+supported        phenom           SAP                          https://jobs.sap.com/en/
+supported        radancy          Sanofi                       https://jobs.sanofi.com/en
+supported        successfactors   Schneider Electric           https://schneiderjobs.com
+supported        phenom           Serco                        https://careers.serco.com/gb/en
+supported        successfactors   Severn Trent                 https://www.careers.severntrent.com/
+supported        workday          Shell                        https://shell.wd3.myworkdayjobs.com/shellcareers
+supported        avature          Siemens                      https://jobs.siemens.com/en_US/externaljobs
+supported        workday          Smith and Nephew             https://www.smith-nephew.com/en-gb/careers
+supported        radancy          Takeda                       https://jobs.takeda.com/
+supported        avature          Tesco                        https://careers.tesco.com/en_GB/careers
+supported        workday          Toyota                       https://careers.toyota.com/us/en
+supported        workday          Unilever                     https://careers.unilever.com/en
+supported        successfactors   United Utilities             https://careers.unitedutilities.com/
+supported        avature          Virgin Media O2              https://jobs.virginmediao2.co.uk/en_US/careersmarketplace
+supported        successfactors   Vodafone                     https://careers.vodafone.com/
+supported        phenom           Warner Bros Discovery        https://careers.wbd.com:443/global/en
+supported        successfactors   easyJet                      https://careers.easyjet.com/en
+unknown-platform None             ADM                          https://www.e-adm.com/
+unknown-platform None             AECOM                        https://aecom.com/careers/
+unknown-platform None             Airbus                       https://www.airbus.com/careers
+unknown-platform None             Anglian Water                https://www.anglianwater.co.uk/careers
+unknown-platform None             Arup                         https://careers.arup.com/
+unknown-platform None             Associated British Foods     https://www.associated.co.uk/careers
+unknown-platform None             BAE Systems                  https://careers.baesystems.com/
+unknown-platform None             Balfour Beatty               https://www.balfourbeatty.com:443/careers/careers-at-balfour-beatty
+unknown-platform None             Boots                        https://www.boots.com/careers
+unknown-platform None             CGI                          https://www.cgi.com/en/careers
+unknown-platform None             Caterpillar                  https://careers.caterpillar.com/en/
+unknown-platform None             Centrica                     https://www.lifeatcentrica.com/
+unknown-platform None             Channel 4                    https://careers.channel4.com/
+unknown-platform None             Co-op                        https://www.coop.com/
+unknown-platform None             Coca-Cola Europacific Partners https://www.coca-cola.com/gb/en
+unknown-platform None             Croda                        https://www.croda.com/en-gb/careers
+unknown-platform None             Cummins                      https://www.cummins.com/en-eu/careers
+unknown-platform None             Dell Technologies            https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers
+unknown-platform None             EDF Energy                   https://careers.edfenergy.com/
+unknown-platform None             Equifax                      https://careers.equifax.com/en/
+unknown-platform None             Greencore                    https://www.careers.greencore.com/
+unknown-platform None             Heineken                     https://www.heineken.com/gb/en/agegateway?returnUrl=%2fcareers
+unknown-platform None             IBM                          https://careers.ibm.com/en_US/careers
+unknown-platform None             Ineos                        https://careers.ineos.com/
+unknown-platform None             JCB                          https://careers.jcb.com/
+unknown-platform None             Jacobs                       https://careers.jacobs.com/
+unknown-platform None             Kier                         https://careers.kier.co.uk/
+unknown-platform None             Kingfisher                   https://careers.kingfisher.com/
+unknown-platform None             Kraft Heinz                  https://careers.kraftheinzcompany.com
+unknown-platform None             Laing O Rourke               https://careers.laingorourke.com/
+unknown-platform None             Leonardo                     https://www.leonardo.com/en/careers
+unknown-platform None             Maersk                       https://www.maersk.com/careers/
+unknown-platform None             Marks and Spencer            https://www.marksspencer.com/careers
+unknown-platform None             McLaren                      https://careers.mclaren.com/
+unknown-platform None             Medtronic                    https://www.medtronic.com/careers
+unknown-platform None             Mitie                        https://careers.mitie.com/
+unknown-platform None             Mondelez                     https://www.mondelezinternational.com:443/
+unknown-platform None             Morgan Sindall               https://www.perfectdomains.co.uk/domain?d=www.morgan.co.uk&ref=3
+unknown-platform None             Mott MacDonald               https://www.mott.com/careers
+unknown-platform None             National Grid                https://jobs.nationalgrid.com/uk
+unknown-platform None             National Highways            https://www.nationalhighways.com/careers
+unknown-platform None             Network Rail                 https://www.networkrail.co.uk/careers
+unknown-platform None             Next                         https://www.apple.com?cid=oas-us-domains-next.com
+unknown-platform None             Nissan                       https://www.nissanmotor.jobs:443/amie/
+unknown-platform None             RELX                         https://www.relx.com/careers
+unknown-platform None             Rentokil                     https://jobs.rentokil-initial.co.uk/
+unknown-platform None             Rolls Royce SMR              https://careers.rolls.com/
+unknown-platform None             Royal Mail                   https://www.domains.co.uk
+unknown-platform None             SSE                          https://careers.sse.com/
+unknown-platform None             Safran                       https://www.safran.com/en-gb/careers
+unknown-platform None             Skanska                      https://www.skanska.com/uk/en-gb/careers
+unknown-platform None             Sky                          https://careers.sky.com/
+unknown-platform None             South West Water             https://www.nexuswatergroup.com/careers/
+unknown-platform None             Synthomer                    https://www.synthomer.com/careers
+unknown-platform None             Thales                       https://www.thales.com/careers
+unknown-platform None             Thames Water                 https://careers.thameswater.co.uk/
+unknown-platform None             Three UK                     https://careers.vodafone.com/uk/
+unknown-platform None             Transport for London         https://www.transportforlondon.co.uk/careers
+unknown-platform None             Turner and Townsend          https://www.turnertownsend.co.uk/careers
+unknown-platform None             WPP                          https://www.wpp.com/en/careers
+unknown-platform None             WSP                          https://www.wsp.com/careers
+unknown-platform None             Warburtons                   https://www.warburtons.com/careers
+unknown-platform None             Wessex Water                 https://careers.ytluk.co.uk/wessex-water/
+unknown-platform None             Yorkshire Water              https://www.yorkshirewater.com/careers
+unsupported      eploy            Amazon                       https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Famazon.jobs%2F
+unsupported      eploy            Babcock                      https://www.babcock.com/home/about/corporate/careers
+unsupported      eploy            Compass Group                https://www.compass.com/careers/
+unsupported      icims            Danone                       https://careers.danone.com/en-global/home.html
+unsupported      teamtailor       Ocado                        https://careers.ocadoretail.com/
+unsupported      eploy            Salesforce                   https://www.salesforce.com/company/careers/?bc=OTH
+unsupported      icims            Screwfix                     https://jobs.screwfix.com/
+unsupported      eploy            Travis Perkins               https://www.travisperkins.co.uk/careers
+unsupported      teamtailor       Victrex                      https://careers.victrex.com/
+
+=== blocked: 3, not-found: 31, supported: 89, unknown-platform: 64, unsupported: 9 ===

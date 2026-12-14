@@ -1,0 +1,69 @@
+OK   avature          Siemens                      host=jobs.siemens.com portal=en_US/externaljobs
+OK   avature          Tesco                        host=careers.tesco.com portal=en_GB/careers
+OK   avature          Virgin Media O2              host=jobs.virginmediao2.co.uk portal=en_US/careersmarketplace
+OK   eightfold        HP                           host=jobs.hp.com domain=hp.com
+OK   eightfold        Lockheed Martin              host=www.lockheedmartin.com domain=air
+OK   eightfold        Northrop Grumman             host=jobs.northropgrumman.com domain=ngc.com
+OK   oracle           Emerson                      host=hdjq.fa.us2.oraclecloud.com site=CX_1
+OK   oracle           Hilton                       host=efet.fa.us2.oraclecloud.com site=CX_1
+OK   oracle           ITV                          host=fa-euup-saasfaprod1.fa.ocs.oraclecloud.com site=CX_1
+OK   oracle           Marriott                     host=ejwl.fa.us2.oraclecloud.com site=CX
+OK   oracle           Pearson                      host=hccz.fa.em3.oraclecloud.com site=CX_2
+OK   phenom           Adobe                        host=careers.adobe.com search_path=us/en/search-results
+OK   phenom           Arla Foods                   host=jobs.arla.com search_path=gb/en/search-results
+OK   phenom           Aston Martin                 host=careers.astonmartin.com search_path=en/listing/search-results
+OK   phenom           Collins Aerospace            host=careers.rtx.com search_path=global/en/search-results
+OK   phenom           DHL                          host=careers.dhl.com search_path=global/en/search-results
+OK   phenom           Honda                        host=careers.honda.com search_path=us/en/search-results
+OK   phenom           Mace Group                   host=careers.macegroup.com search_path=gb/en/search-results
+OK   phenom           Molson Coors                 host=careers.molsoncoors.com search_path=gb/en/search-results
+OK   phenom           Roche                        host=careers.roche.com search_path=global/en/search-results
+OK   phenom           SAP                          host=jobs.sap.com search_path=media/hltbxpow/search-results
+OK   phenom           Serco                        host=careers.serco.com search_path=gb/en/search-results
+OK   phenom           Warner Bros Discovery        host=careers.wbd.com:443 search_path=global/en/search-results
+OK   radancy          L Oreal                      host=careers.loreal.com path_prefix=
+OK   radancy          Lindt                        host=jobs.lindt.co.uk path_prefix=
+OK   radancy          Primark                      host=careers.primark.com path_prefix=
+OK   radancy          Takeda                       host=jobs.takeda.com path_prefix=
+OK   smartrecruiters  Bosch                        board=BoschGroup
+OK   smartrecruiters  Informa                      board=InformaGroupPlc
+OK   successfactors   BT                           host=jobs.bt.com site=
+OK   successfactors   Bakkavor                     host=jobs.bakkavor.com site=
+OK   successfactors   Britvic                      host=careers.britvic.com site=
+OK   successfactors   Carlsberg                    host=careers.carlsberg.com site=
+OK   successfactors   Coty                         host=careers.coty.com site=
+OK   successfactors   DSV                          host=jobs.dsv.com site=
+OK   successfactors   Ferrero                      host=jobs.ferrero.com site=
+OK   successfactors   Fujitsu                      host=www.jobs.global.fujitsu.com site=
+OK   successfactors   Jaguar Land Rover            host=www.jaguarlandrovercareers.com site=
+OK   successfactors   Kellanova                    host=jobs.kellanova.com site=
+OK   successfactors   Paramount                    host=careers.paramount.com site=
+OK   successfactors   Premier Foods                host=careers.premierfoods.co.uk site=
+OK   successfactors   QinetiQ                      host=careers.qinetiq.com site=
+OK   successfactors   Reckitt                      host=careers.reckitt.com site=
+OK   successfactors   Severn Trent                 host=www.careers.severntrent.com site=
+OK   successfactors   United Utilities             host=careers.unitedutilities.com site=
+OK   successfactors   Vodafone                     host=opportunities.vodafone.com site=
+OK   workday          Accenture                    host=accenture.wd103.myworkdayjobs.com tenant=accenture site=AccentureCareers
+OK   workday          BP                           host=bpinternational.wd3.myworkdayjobs.com tenant=bpinternational site=bpCareers
+OK   workday          Bayer                        host=bayer.wd103.myworkdayjobs.com tenant=bayer site=Bayer_External_Career_Site
+OK   workday          Dentsu                       host=dentsuaegis.wd3.myworkdayjobs.com tenant=dentsuaegis site=DAN_GLOBAL
+OK   workday          MSD                          host=msd.wd5.myworkdayjobs.com tenant=msd site=SearchJobs
+OK   workday          Nationwide Building Society  host=nationwide.wd1.myworkdayjobs.com tenant=nationwide site=Nationwide_Career
+OK   workday          Toyota                       host=toyota.wd503.myworkdayjobs.com tenant=toyota site=TMNA
+MISS successfactors   Capgemini                    could not locate board parameters
+MISS successfactors   Cargill                      could not locate board parameters
+MISS oracle           Costain                      could not locate board parameters
+MISS phenom           Drax                         could not locate board parameters
+MISS successfactors   E.ON                         could not locate board parameters
+MISS successfactors   GKN Aerospace                could not locate board parameters
+MISS eightfold        Heathrow Airport             could not locate board parameters
+MISS successfactors   Lidl                         could not locate board parameters
+MISS eightfold        Microsoft                    could not locate board parameters
+MISS phenom           Northumbrian Water           careers page unreachable
+MISS oracle           Oracle                       could not locate board parameters
+MISS avature          PepsiCo                      could not locate board parameters
+MISS successfactors   Schneider Electric           could not locate board parameters
+MISS successfactors   easyJet                      could not locate board parameters
+
+=== extracted 53, could not pin down 14 ===
