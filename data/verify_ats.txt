@@ -1,0 +1,60 @@
+firm                         platform           raw  early  biz  reg  sample
+Arla Foods                   phenom              44      0    0    0  
+Kellanova                    successfactors      41      0    0    0  
+Reckitt                      successfactors     127      2    0    0  
+L Oreal                      radancy            418      0    0    0  
+Coty                         successfactors       0      0    0    0  
+Britvic                      successfactors       0      0    0    0  
+Carlsberg                    successfactors       0      0    0    0  
+Molson Coors                 phenom               0      0    0    0  
+Bakkavor                     successfactors       0      0    0    0  
+Premier Foods                successfactors       0      0    0    0  
+Ferrero                      successfactors     136      1    0    0  
+Lindt                        radancy              0      0    0    0  
+Jaguar Land Rover            successfactors      34      0    0    0  
+Toyota                       workday            106      0    0    0  
+Honda                        phenom               0      0    0    0  
+Aston Martin                 phenom           ERROR HTTPError: 404 Client Error: Not Found for url: https://careers.astonma
+Bosch                        smartrecruiters   1000    243   43    2  [hong-kong] Internship for Mobility Solutions, Purchasing -  @ Hong Kong, Hong Kong
+                                                                    [uk] Events & Marketing Graduate @ Worcester, England, 
+Siemens                      avature              6      0    0    0  
+Emerson                      oracle               0      0    0    0  
+QinetiQ                      successfactors     169      0    0    0  
+Collins Aerospace            phenom             178      1    0    0  
+BP                           workday            167      4    3    0  
+United Utilities             successfactors       0      0    0    0  
+Severn Trent                 successfactors     110     27   10    8  [uk] Summer Placement - Commercial Cost Analyst @ Coventry, England, G
+                                                                    [uk] Summer Placement - Finance @ Coventry, England, G
+                                                                    [uk] Armed Forces Placement Scheme - Field Operations @ Nottinghamshire, Eng
+MSD                          workday             54      9    1    0  
+Roche                        phenom              46      1    0    0  
+Bayer                        workday             34      7    3    0  
+Takeda                       radancy              0      0    0    0  
+Vodafone                     successfactors     151      0    0    0  
+BT                           successfactors       0      0    0    0  
+Virgin Media O2              avature              8      0    0    0  
+Tesco                        avature             10      0    0    0  
+Primark                      radancy              0      0    0    0  
+HP                           eightfold        ERROR HTTPError: 404 Client Error: Not Found for url: https://jobs.hp.com/api
+SAP                          phenom           ERROR HTTPError: 404 Client Error: Not Found for url: https://jobs.sap.com/en
+Adobe                        phenom              16      5    4    4  [uk] 2027 Intern - Digital Strategy Analyst @ London, London, City
+                                                                    [uk] 2027 Intern - PR & Communications Intern @ London, London, City
+                                                                    [uk] 2027 Intern - Marketing Operations @ London, London, City
+Accenture                    workday            500      0    0    0  
+Fujitsu                      successfactors       0      0    0    0  
+Lockheed Martin              eightfold        ERROR JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Northrop Grumman             eightfold           52      0    0    0  
+Mace Group                   phenom             262      1    0    0  
+DHL                          phenom             291      0    0    0  
+DSV                          successfactors     175      0    0    0  
+Marriott                     oracle               0      0    0    0  
+Hilton                       oracle               0      0    0    0  
+Warner Bros Discovery        phenom              20      0    0    0  
+Paramount                    successfactors       0      0    0    0  
+ITV                          oracle               0      0    0    0  
+Dentsu                       workday            110      6    0    0  
+Informa                      smartrecruiters    168      3    1    0  
+Pearson                      oracle               0      0    0    0  
+Nationwide Building Society  workday             51      0    0    0  
+Serco                        phenom             293      0    0    0  
+VERIFIED 30

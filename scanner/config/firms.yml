@@ -1206,3 +1206,281 @@ firms:
     # Runs a 13-month Industrial Placement Programme (July to July). Only
     # the 2027 apprenticeships were live when added; the placement intake
     # posts to this board when it opens.
+
+  # ========== Round 5: ATS fingerprint audit (2026-12-14) ==========
+  # Found by tools/fingerprint_ats.py + extract_config.py: firms on platforms
+  # already supported whose boards sit on hostnames no name-guess would reach
+  # (JLR -> jaguarlandrovercareers.com, BT -> jobs.bt.com, Vodafone ->
+  # opportunities.vodafone.com). Only configs VERIFIED to return postings are
+  # enabled; the rest are listed at the end, disabled, with what went wrong.
+
+  - name: Accenture
+    tier: Corporate - Consulting
+    platform: workday
+    enabled: true
+    business_only: true
+    host: accenture.wd103.myworkdayjobs.com
+    site: AccentureCareers
+    tenant: accenture
+    passes:
+      - locationCountry: ["d903bb3fedad45039383f6de334ad4db", "d4afdeb461d446e4babd204bd102dba8", "6cb77610a8a543aea2d6bc10457e35d4", "29247e57dbaf46fb855b224e03170bc7"]
+
+  - name: Adobe
+    tier: Corporate - Tech
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: careers.adobe.com
+    search_path: us/en/search-results
+    # 4 in-region business roles when added
+
+  - name: Arla Foods
+    tier: Corporate - FMCG
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: jobs.arla.com
+    search_path: gb/en/search-results
+
+  - name: BP
+    tier: Corporate - Energy
+    platform: workday
+    enabled: true
+    business_only: true
+    host: bpinternational.wd3.myworkdayjobs.com
+    site: bpCareers
+    tenant: bpinternational
+
+  - name: Bayer
+    tier: Corporate - Pharma
+    platform: workday
+    enabled: true
+    business_only: true
+    host: bayer.wd103.myworkdayjobs.com
+    site: Bayer_External_Career_Site
+    tenant: bayer
+    passes:
+      - workerSubType: ["9ceaeda25dcb1000df2e3c447ed20000"]
+      - country: ["d903bb3fedad45039383f6de334ad4db", "6cb77610a8a543aea2d6bc10457e35d4", "29247e57dbaf46fb855b224e03170bc7", "d4afdeb461d446e4babd204bd102dba8"]
+
+  - name: Bosch
+    tier: Corporate - Industrials
+    platform: smartrecruiters
+    enabled: true
+    business_only: true
+    board: BoschGroup
+    # 2 in-region business roles when added
+
+  - name: Collins Aerospace
+    tier: Corporate - Aerospace
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: careers.rtx.com
+    search_path: global/en/search-results
+
+  - name: DHL
+    tier: Corporate - Logistics
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: careers.dhl.com
+    search_path: global/en/search-results
+
+  - name: DSV
+    tier: Corporate - Logistics
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: jobs.dsv.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+
+  - name: Dentsu
+    tier: Corporate - Media
+    platform: workday
+    enabled: true
+    business_only: true
+    host: dentsuaegis.wd3.myworkdayjobs.com
+    site: DAN_GLOBAL
+    tenant: dentsuaegis
+    passes:
+      - workerSubType: ["a1d49fbf518a01826699bf0c63153d22"]
+      - locationCountry: ["d903bb3fedad45039383f6de334ad4db", "6cb77610a8a543aea2d6bc10457e35d4", "d4afdeb461d446e4babd204bd102dba8", "29247e57dbaf46fb855b224e03170bc7"]
+
+  - name: Ferrero
+    tier: Corporate - FMCG
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: jobs.ferrero.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+
+  - name: Informa
+    tier: Corporate - Media
+    platform: smartrecruiters
+    enabled: true
+    business_only: true
+    board: InformaGroupPlc
+
+  - name: Jaguar Land Rover
+    tier: Corporate - Automotive
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: www.jaguarlandrovercareers.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+
+  - name: Kellanova
+    tier: Corporate - FMCG
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: jobs.kellanova.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+
+  - name: MSD
+    tier: Corporate - Pharma
+    platform: workday
+    enabled: true
+    business_only: true
+    host: msd.wd5.myworkdayjobs.com
+    site: SearchJobs
+    tenant: msd
+    passes:
+      - workerSubType: ["778f59ec4f0a0198986b520b021105b1"]
+      - locations: ["7ecbbff47ce101307be23203e421cbe9", "778f59ec4f0a0148d1516e06a8105036"]
+
+  - name: Mace Group
+    tier: Corporate - Property
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: careers.macegroup.com
+    search_path: gb/en/search-results
+
+  - name: Nationwide Building Society
+    tier: Corporate - Banking
+    platform: workday
+    enabled: true
+    business_only: true
+    host: nationwide.wd1.myworkdayjobs.com
+    site: Nationwide_Career
+    tenant: nationwide
+
+  - name: Northrop Grumman
+    tier: Corporate - Defence
+    platform: eightfold
+    enabled: true
+    business_only: true
+    host: jobs.northropgrumman.com
+    domain: ngc.com
+
+  - name: QinetiQ
+    tier: Corporate - Defence
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: careers.qinetiq.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+
+  - name: Reckitt
+    tier: Corporate - FMCG
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: careers.reckitt.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+
+  - name: Roche
+    tier: Corporate - Pharma
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: careers.roche.com
+    search_path: global/en/search-results
+
+  - name: Serco
+    tier: Corporate - Services
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: careers.serco.com
+    search_path: gb/en/search-results
+
+  - name: Severn Trent
+    tier: Corporate - Utilities
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: www.careers.severntrent.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+    # 8 in-region business roles when added
+
+  - name: Siemens
+    tier: Corporate - Industrials
+    platform: avature
+    enabled: true
+    business_only: true
+    host: jobs.siemens.com
+    portal: en_US/externaljobs
+
+  - name: Tesco
+    tier: Corporate - Retail
+    platform: avature
+    enabled: true
+    business_only: true
+    host: careers.tesco.com
+    portal: en_GB/careers
+
+  - name: Toyota
+    tier: Corporate - Automotive
+    platform: workday
+    enabled: true
+    business_only: true
+    host: toyota.wd503.myworkdayjobs.com
+    site: TMNA
+    tenant: toyota
+
+  - name: Virgin Media O2
+    tier: Corporate - Telecoms
+    platform: avature
+    enabled: true
+    business_only: true
+    host: jobs.virginmediao2.co.uk
+    portal: en_US/careersmarketplace
+
+  - name: Vodafone
+    tier: Corporate - Telecoms
+    platform: successfactors
+    enabled: true
+    business_only: true
+    host: opportunities.vodafone.com
+    site: ""
+    keywords: ["", "placement", "intern", "graduate", "undergraduate"]
+    countries: ["United Kingdom"]
+
+  - name: Warner Bros Discovery
+    tier: Corporate - Media
+    platform: phenom
+    enabled: true
+    business_only: true
+    host: careers.wbd.com:443
+    search_path: global/en/search-results
+
+  # Extracted but NOT enabled: these configs fetched nothing, so the board
+  # parameters are wrong and they would fail silently every morning.
+  # Each needs a manual look: Aston Martin, BT, Bakkavor, Britvic, Carlsberg, Coty, Emerson, Fujitsu, HP, Hilton, Honda, ITV, Lindt, Lockheed Martin, Marriott, Molson Coors, Paramount, Pearson, Premier Foods, Primark, SAP, Takeda, United Utilities

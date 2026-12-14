@@ -1,0 +1,454 @@
+[
+  {
+    "platform": "phenom",
+    "host": "jobs.arla.com",
+    "search_path": "gb/en/search-results",
+    "name": "Arla Foods",
+    "raw": 44,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "jobs.kellanova.com",
+    "site": "",
+    "name": "Kellanova",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 41,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "careers.reckitt.com",
+    "site": "",
+    "name": "Reckitt",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 127,
+    "early": 2,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "radancy",
+    "host": "careers.loreal.com",
+    "path_prefix": "",
+    "name": "L Oreal",
+    "regions": [
+      "uk",
+      "hong-kong",
+      "china"
+    ],
+    "raw": 418,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "jobs.ferrero.com",
+    "site": "",
+    "name": "Ferrero",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 136,
+    "early": 1,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "www.jaguarlandrovercareers.com",
+    "site": "",
+    "name": "Jaguar Land Rover",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 34,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "workday",
+    "host": "toyota.wd503.myworkdayjobs.com",
+    "tenant": "toyota",
+    "site": "TMNA",
+    "name": "Toyota",
+    "passes": [
+      {}
+    ],
+    "raw": 106,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "smartrecruiters",
+    "board": "BoschGroup",
+    "name": "Bosch",
+    "raw": 1000,
+    "early": 243,
+    "biz": 43,
+    "in_region": 2
+  },
+  {
+    "platform": "avature",
+    "host": "jobs.siemens.com",
+    "portal": "en_US/externaljobs",
+    "name": "Siemens",
+    "raw": 6,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "careers.qinetiq.com",
+    "site": "",
+    "name": "QinetiQ",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 169,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "phenom",
+    "host": "careers.rtx.com",
+    "search_path": "global/en/search-results",
+    "name": "Collins Aerospace",
+    "raw": 178,
+    "early": 1,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "workday",
+    "host": "bpinternational.wd3.myworkdayjobs.com",
+    "tenant": "bpinternational",
+    "site": "bpCareers",
+    "name": "BP",
+    "passes": [
+      {}
+    ],
+    "raw": 167,
+    "early": 4,
+    "biz": 3,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "www.careers.severntrent.com",
+    "site": "",
+    "name": "Severn Trent",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 110,
+    "early": 27,
+    "biz": 10,
+    "in_region": 8
+  },
+  {
+    "platform": "workday",
+    "host": "msd.wd5.myworkdayjobs.com",
+    "tenant": "msd",
+    "site": "SearchJobs",
+    "name": "MSD",
+    "passes": [
+      {
+        "workerSubType": [
+          "778f59ec4f0a0198986b520b021105b1"
+        ]
+      },
+      {
+        "locations": [
+          "7ecbbff47ce101307be23203e421cbe9",
+          "778f59ec4f0a0148d1516e06a8105036"
+        ]
+      }
+    ],
+    "raw": 54,
+    "early": 9,
+    "biz": 1,
+    "in_region": 0
+  },
+  {
+    "platform": "phenom",
+    "host": "careers.roche.com",
+    "search_path": "global/en/search-results",
+    "name": "Roche",
+    "raw": 46,
+    "early": 1,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "workday",
+    "host": "bayer.wd103.myworkdayjobs.com",
+    "tenant": "bayer",
+    "site": "Bayer_External_Career_Site",
+    "name": "Bayer",
+    "passes": [
+      {
+        "workerSubType": [
+          "9ceaeda25dcb1000df2e3c447ed20000"
+        ]
+      },
+      {
+        "country": [
+          "d903bb3fedad45039383f6de334ad4db",
+          "6cb77610a8a543aea2d6bc10457e35d4",
+          "29247e57dbaf46fb855b224e03170bc7",
+          "d4afdeb461d446e4babd204bd102dba8"
+        ]
+      }
+    ],
+    "raw": 34,
+    "early": 7,
+    "biz": 3,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "opportunities.vodafone.com",
+    "site": "",
+    "name": "Vodafone",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 151,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "avature",
+    "host": "jobs.virginmediao2.co.uk",
+    "portal": "en_US/careersmarketplace",
+    "name": "Virgin Media O2",
+    "raw": 8,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "avature",
+    "host": "careers.tesco.com",
+    "portal": "en_GB/careers",
+    "name": "Tesco",
+    "raw": 10,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "phenom",
+    "host": "careers.adobe.com",
+    "search_path": "us/en/search-results",
+    "name": "Adobe",
+    "raw": 16,
+    "early": 5,
+    "biz": 4,
+    "in_region": 4
+  },
+  {
+    "platform": "workday",
+    "host": "accenture.wd103.myworkdayjobs.com",
+    "tenant": "accenture",
+    "site": "AccentureCareers",
+    "name": "Accenture",
+    "passes": [
+      {
+        "locationCountry": [
+          "d903bb3fedad45039383f6de334ad4db",
+          "d4afdeb461d446e4babd204bd102dba8",
+          "6cb77610a8a543aea2d6bc10457e35d4",
+          "29247e57dbaf46fb855b224e03170bc7"
+        ]
+      }
+    ],
+    "raw": 500,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "eightfold",
+    "host": "jobs.northropgrumman.com",
+    "domain": "ngc.com",
+    "name": "Northrop Grumman",
+    "raw": 52,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "phenom",
+    "host": "careers.macegroup.com",
+    "search_path": "gb/en/search-results",
+    "name": "Mace Group",
+    "raw": 262,
+    "early": 1,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "phenom",
+    "host": "careers.dhl.com",
+    "search_path": "global/en/search-results",
+    "name": "DHL",
+    "raw": 291,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "successfactors",
+    "host": "jobs.dsv.com",
+    "site": "",
+    "name": "DSV",
+    "keywords": [
+      "",
+      "placement",
+      "intern",
+      "graduate",
+      "undergraduate"
+    ],
+    "countries": [
+      "United Kingdom"
+    ],
+    "raw": 175,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "phenom",
+    "host": "careers.wbd.com:443",
+    "search_path": "global/en/search-results",
+    "name": "Warner Bros Discovery",
+    "raw": 20,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "workday",
+    "host": "dentsuaegis.wd3.myworkdayjobs.com",
+    "tenant": "dentsuaegis",
+    "site": "DAN_GLOBAL",
+    "name": "Dentsu",
+    "passes": [
+      {
+        "workerSubType": [
+          "a1d49fbf518a01826699bf0c63153d22"
+        ]
+      },
+      {
+        "locationCountry": [
+          "d903bb3fedad45039383f6de334ad4db",
+          "6cb77610a8a543aea2d6bc10457e35d4",
+          "d4afdeb461d446e4babd204bd102dba8",
+          "29247e57dbaf46fb855b224e03170bc7"
+        ]
+      }
+    ],
+    "raw": 110,
+    "early": 6,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "smartrecruiters",
+    "board": "InformaGroupPlc",
+    "name": "Informa",
+    "raw": 168,
+    "early": 3,
+    "biz": 1,
+    "in_region": 0
+  },
+  {
+    "platform": "workday",
+    "host": "nationwide.wd1.myworkdayjobs.com",
+    "tenant": "nationwide",
+    "site": "Nationwide_Career",
+    "name": "Nationwide Building Society",
+    "passes": [
+      {}
+    ],
+    "raw": 51,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  },
+  {
+    "platform": "phenom",
+    "host": "careers.serco.com",
+    "search_path": "gb/en/search-results",
+    "name": "Serco",
+    "raw": 293,
+    "early": 0,
+    "biz": 0,
+    "in_region": 0
+  }
+]
